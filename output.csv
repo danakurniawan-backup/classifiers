@@ -1,0 +1,6 @@
+Name, Best Training Score, Testing Score
+NearestNeighbors, 0.9166666666666667, 0.935
+LogisticRegression, 0.57, 0.615
+DecisionTree, 0.9833333333333334, 0.995
+RandomForest, 0.9400000000000001, 0.955
+AdaBoost, 0.6900000000000001, 0.66
